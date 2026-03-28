@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "browser-automation": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        "${HOME}/.kiro/mcp-servers/browser-automation",
+        "mcp",
+        "run",
+        "server.py"
+      ],
+      "disabled": false,
+      "autoApprove": [
+        "navigate",
+        "click",
+        "screenshot",
+        "get_text",
+        "fill"
+      ]
+    }
+  }
+}
